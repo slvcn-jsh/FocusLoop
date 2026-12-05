@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-05",
+  "sourceCommit": "ac54d8db9361e83a176144e19ca886f61a88334e",
+  "nativeVersion": "0.3-native-ui",
+  "narration": "Microsoft Zira Desktop",
+  "narrationType": "local synthetic speech",
+  "provenance": "Native screen walkthrough \u00b7 synthetic test captures",
+  "segments": [
+    {
+      "id": "introduction",
+      "start": 0.0,
+      "duration": 11,
+      "screenshot": "compact-home.png"
+    },
+    {
+      "id": "awareness",
+      "start": 11.0,
+      "duration": 11,
+      "screenshot": "compact-home.png"
+    },
+    {
+      "id": "intention",
+      "start": 22.0,
+      "duration": 10.0,
+      "screenshot": "compact-editor.png"
+    },
+    {
+      "id": "session",
+      "start": 32.0,
+      "duration": 11,
+      "screenshot": "compact-active.png"
+    },
+    {
+      "id": "reflection",
+      "start": 43.0,
+      "duration": 11,
+      "screenshot": "compact-reflection.png"
+    },
+    {
+      "id": "summary",
+      "start": 54.0,
+      "duration": 10.0,
+      "screenshot": "compact-summary.png"
+    },
+    {
+      "id": "adaptive",
+      "start": 64.0,
+      "duration": 12,
+      "screenshot": "unfolded-home.png"
+    },
+    {
+      "id": "closing",
+      "start": 76.0,
+      "duration": 10.0,
+      "screenshot": "compact-settings.png"
+    }
+  ],
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p"
+      },
+      {
+        "codec_name": "aac"
+      }
+    ],
+    "format": {
+      "duration": "86.021333",
+      "size": "1619179"
+    }
+  }
+}

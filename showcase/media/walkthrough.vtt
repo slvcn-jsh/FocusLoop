@@ -1,0 +1,76 @@
+WEBVTT
+
+NOTE Local synthetic speech narration; native test captures.
+
+00:00:00.000 --> 00:00:03.994
+Meet FocusLoop, a native Android project for intentional app use.
+
+00:00:03.994 --> 00:00:08.972
+This walkthrough presents representative native screens with synthetic
+test data.
+
+00:00:08.972 --> 00:00:11.000
+Development is still in progress.
+
+00:00:11.000 --> 00:00:14.947
+The home screen brings intentions and usage context together.
+
+00:00:14.947 --> 00:00:16.694
+These numbers are examples.
+
+00:00:16.694 --> 00:00:22.000
+Android Usage Access is optional, and manual sessions remain available
+without it.
+
+00:00:22.000 --> 00:00:25.649
+Create an intention with a title and planned duration.
+
+00:00:25.649 --> 00:00:28.419
+An app target and reminders are optional.
+
+00:00:28.419 --> 00:00:32.000
+This editor capture shows the lower part of the form.
+
+00:00:32.000 --> 00:00:34.184
+Start one session at a time.
+
+00:00:34.184 --> 00:00:37.617
+Pause, resume, extend, or finish when ready.
+
+00:00:37.617 --> 00:00:43.000
+Session time is app owned, and extensions preserve the original plan.
+
+00:00:43.000 --> 00:00:45.867
+After finishing, choose whether to reflect.
+
+00:00:45.867 --> 00:00:50.800
+Completed, partly completed, and not completed are self reported
+outcomes.
+
+00:00:50.800 --> 00:00:54.000
+Choosing not to answer is always a valid option.
+
+00:00:54.000 --> 00:00:57.678
+Review the original plan, extensions, and recorded session time.
+
+00:00:57.678 --> 00:01:04.000
+These independent test screens use different sample states, and are
+not a continuous recording of one session.
+
+00:01:04.000 --> 00:01:07.182
+FocusLoop includes compact and expanded layouts.
+
+00:01:07.182 --> 00:01:10.564
+This expanded test viewport shows how panels adapt.
+
+00:01:10.564 --> 00:01:16.000
+Live folding, resizing, and assistive technology still need further
+manual review.
+
+00:01:16.000 --> 00:01:20.561
+Explore the interactive browser demo to try the core journey with
+sample data.
+
+00:01:20.561 --> 00:01:26.000
+The native Android app remains the reference as FocusLoop develops
+toward its next milestone.

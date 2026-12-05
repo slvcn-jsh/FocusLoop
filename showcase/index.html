@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore FocusLoop, a native Android digital wellbeing app in development. Watch native screen captures and try an interactive browser simulation with sample data."
+    />
+    <meta name="color-scheme" content="light" />
+    <title>FocusLoop — A little awareness. A plan that stays yours.</title>
+    <link rel="icon" href="assets/loop.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="site.mjs"></script>
+    <script type="module" src="app.mjs"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="wordmark" href="#main"
+        ><img
+          src="assets/loop.svg"
+          width="30"
+          height="30"
+          alt=""
+        />FocusLoop<span class="wordmark-note">/ development journal</span></a
+      >
+      <nav aria-label="Showcase">
+        <a href="#walkthrough">Walkthrough</a><a href="#try">Try it</a
+        ><a href="#progress">Progress</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow status"
+            ><span class="status-dot" aria-hidden="true"></span> Native Android
+            · In development</span
+          >
+          <h1 id="hero-title">
+            A little awareness.<br />A plan that<br /><em>stays yours.</em>
+          </h1>
+          <p class="hero-description">
+            Meet FocusLoop. Set an intention, make room to focus, and reflect on
+            how it went. Your next step is always your choice.
+          </p>
+          <div class="button-row">
+            <a class="button primary" href="#try"
+              >Try the interactive demo <span aria-hidden="true">↗</span></a
+            ><a class="button secondary" href="#walkthrough"
+              >Watch the walkthrough</a
+            >
+          </div>
+          <p class="quiet hero-footnote">
+            No APK. No account. A small preview of a project taking shape.
+          </p>
+        </div>
+        <div class="hero-visual">
+          <span class="visual-label eyebrow"
+            >01 / INTENTION → SESSION → REFLECTION</span
+          >
+          <div class="preview-window">
+            <div class="preview-window-top">
+              <span class="mini-mark" aria-hidden="true"></span> FocusLoop
+              <span class="preview-tag">Browser simulation</span>
+            </div>
+            <p class="eyebrow">MAKE A LITTLE ROOM</p>
+            <h2>What would you<br />like to focus on?</h2>
+            <div class="preview-intention">
+              <span class="mini-mark" aria-hidden="true"></span>
+              <div>
+                <strong>Read a chapter</strong
+                ><span>One intention. Your own pace.</span>
+              </div>
+              <span class="time-pill">25 min</span>
+            </div>
+            <div class="preview-ring">
+              <span
+                >25<span class="timer-colon">:</span>00<small
+                  >A MOMENT TO BEGIN</small
+                ></span
+              >
+            </div>
+            <a class="button primary" href="#try"
+              >Make this moment yours <span aria-hidden="true">→</span></a
+            >
+            <p class="quiet">Illustrative preview · try the controls below</p>
+          </div>
+          <div class="visual-caption">
+            <span class="caption-rule"></span>
+            <p>
+              Pause. Extend. Change your mind.<br />Focus without the forced
+              lockout.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="principles wrap" aria-label="Product principles">
+        <div>
+          <span class="eyebrow">01 / INTENTION</span>
+          <h2>Start with your why.</h2>
+          <p>
+            Choose what you want to do and how much time you want to make for
+            it.
+          </p>
+        </div>
+        <div>
+          <span class="eyebrow">02 / AUTONOMY</span>
+          <h2>A plan, with room.</h2>
+          <p>
+            Pause, resume, or deliberately extend. The original plan stays part
+            of the story.
+          </p>
+        </div>
+        <div>
+          <span class="eyebrow">03 / REFLECTION</span>
+          <h2>Notice, without judgment.</h2>
+          <p>
+            Choose an outcome or skip the question. Finishing a timer never
+            implies success.
+          </p>
+        </div>
+      </section>
+      <section
+        id="walkthrough"
+        class="section wrap"
+        aria-labelledby="walkthrough-title"
+      >
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A LOOK INSIDE THE ANDROID APP</span>
+            <h2 id="walkthrough-title">See the idea take shape.</h2>
+          </div>
+          <p>
+            Representative native screens, captured with synthetic test data.
+            This is a screen-based walkthrough, not a live interaction
+            recording.
+          </p>
+        </div>
+        <video
+          class="walkthrough-video"
+          controls
+          playsinline
+          preload="none"
+          poster="media/walkthrough-poster.jpg"
+          aria-label="FocusLoop native screen walkthrough"
+          aria-describedby="video-context"
+        >
+          <source src="media/walkthrough.mp4" type="video/mp4" />
+          <track
+            kind="captions"
+            src="media/walkthrough.vtt"
+            srclang="en"
+            label="English"
+            default
+          />
+          Your browser cannot play the video. Read the written walkthrough
+          below.
+        </video>
+        <div class="media-meta">
+          <p id="video-context">
+            Native UI <span data-native-version>0.3-native-ui</span> · Local
+            synthetic narration · Independent synthetic fixtures; screens may
+            show different example sessions.
+          </p>
+          <a href="media/walkthrough.mp4" download>Download MP4 ↓</a>
+        </div>
+        <details class="transcript">
+          <summary>Read the walkthrough</summary>
+          <ol>
+            <li>
+              <strong>Awareness:</strong> Home separates device usage estimates
+              from your intentions and session records. The figures shown are
+              synthetic.
+            </li>
+            <li>
+              <strong>Intention:</strong> Choose a title and duration. Android
+              Usage Access is optional for manual focus.
+            </li>
+            <li>
+              <strong>Session:</strong> Pause, resume, extend, or finish.
+              Extensions preserve the original plan.
+            </li>
+            <li>
+              <strong>Reflection:</strong> Choose your own outcome or skip. A
+              session ending is separate from achieving your intention.
+            </li>
+            <li>
+              <strong>Summary:</strong> Review session information and any
+              self-reported outcome without combining them into an inferred
+              success score.
+            </li>
+            <li>
+              <strong>Adaptive interface:</strong> Compact and expanded native
+              test captures show different arrangements. They do not prove
+              continuous physical fold transitions.
+            </li>
+          </ol>
+          <p>
+            The video presents existing native test captures. It does not
+            demonstrate new physical-device interaction, background reminder
+            delivery, or behavioral effectiveness.
+          </p>
+        </details>
+      </section>
+      <section
+        id="try"
+        class="demo-section section"
+        aria-labelledby="demo-title"
+      >
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">GET A FEEL FOR THE FLOW</span>
+              <h2 id="demo-title">
+                A small intention.<br />A complete journey.
+              </h2>
+            </div>
+            <p>
+              A separate browser simulation of the session flow. All usage
+              figures are sample data. Nothing is read from your device.
+            </p>
+          </div>
+          <div class="demo-layout">
+            <aside class="demo-guide">
+              <span class="eyebrow">YOUR TWO-MINUTE TOUR</span>
+              <ol>
+                <li>
+                  <strong>Make a plan</strong
+                  ><span>Choose an intention and duration.</span>
+                </li>
+                <li>
+                  <strong>Try the controls</strong
+                  ><span>Pause, extend, or skip ahead to a checkpoint.</span>
+                </li>
+                <li>
+                  <strong>Close the loop</strong
+                  ><span
+                    >Finish, reflect if you want, and see your summary.</span
+                  >
+                </li>
+              </ol>
+              <p>
+                Feel free to explore. Demo records stay in this tab’s memory and
+                clear when you reload or reset.
+              </p>
+              <a href="demo.html">Open demo on its own ↗</a>
+            </aside>
+            <div class="demo" id="demo-app">
+              <noscript
+                ><p>
+                  The interactive demo needs JavaScript. You can still watch the
+                  video and read the walkthrough above.
+                </p></noscript
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section wrap" aria-labelledby="native-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">THE NATIVE BUILD</span>
+            <h2 id="native-title">
+              Built for Android.<br />Designed to make room.
+            </h2>
+          </div>
+          <p>
+            These are real Compose UI captures from the documented native test
+            run, with synthetic fixtures and their original test banners.
+          </p>
+        </div>
+        <div class="native-gallery">
+          <figure>
+            <a href="assets/native-home.webp"
+              ><img
+                src="assets/native-home.webp"
+                alt="Compact native Home with a synthetic usage estimate and intention card; UI test banner retained"
+                width="695"
+                height="1600"
+                loading="lazy"
+            /></a>
+            <figcaption>Home · compact native capture</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/native-active.webp"
+              ><img
+                src="assets/native-active.webp"
+                alt="Native active-session screen using synthetic test data"
+                width="695"
+                height="1600"
+                loading="lazy"
+            /></a>
+            <figcaption>Session · compact native capture</figcaption>
+          </figure>
+          <figure class="expanded-capture">
+            <a href="assets/native-expanded.webp"
+              ><img
+                src="assets/native-expanded.webp"
+                alt="Expanded native Home with paired content panels and synthetic data"
+                width="1000"
+                height="1219"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Expanded Home · constrained 680 dp test layout
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section
+        id="progress"
+        class="progress-section section wrap"
+        aria-labelledby="progress-title"
+      >
+        <div>
+          <span class="eyebrow">BUILDING IN THE OPEN, HONESTLY</span>
+          <h2 id="progress-title">
+            A work in progress.<br />Worth sharing along the way.
+          </h2>
+          <p>
+            The preview represents a stable development snapshot. The Android
+            app can continue evolving while this showcase stays tied to a
+            clearly identified milestone.
+          </p>
+          <dl class="milestone">
+            <div>
+              <dt>Android reference</dt>
+              <dd data-native-version>0.3-native-ui</dd>
+            </div>
+            <div>
+              <dt>Showcase updated</dt>
+              <dd data-updated>5 December 2026</dd>
+            </div>
+            <div>
+              <dt>Source snapshot</dt>
+              <dd><code data-source-commit>ac54d8d</code></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="progress-cards">
+          <article>
+            <span class="eyebrow"
+              >IMPLEMENTED IN THE NATIVE DEVELOPMENT BUILD</span
+            >
+            <h3>The core loop</h3>
+            <p>
+              Intentions, one active session, pause/resume, extensions, optional
+              reflection, history, settings, and usage views with explicit
+              coverage limits.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">BEFORE RELEASE PREPARATION</span>
+            <h3>Verify the real-world edges</h3>
+            <p data-current-work>
+              Manual accessibility, fold/resize, recovery and reminder-delivery
+              verification remain before release preparation.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">A CLEAR BOUNDARY</span>
+            <h3>A preview, with context</h3>
+            <p>
+              The browser demo does not run the APK. It does not collect Android
+              usage, send notifications, or reproduce Room persistence and
+              reboot recovery. No effectiveness or production-readiness claim is
+              made.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <a class="wordmark" href="#main"
+        ><img src="assets/loop.svg" width="24" height="24" alt="" />FocusLoop</a
+      >
+      <p>Your intentions. Your pace. Your choice.</p>
+      <a href="#try">Take another look ↑</a>
+    </footer>
+  </body>
+</html>

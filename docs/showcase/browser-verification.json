@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-05T15:54:35.444Z",
+  "scope": "Local browser showcase only; no Android tests or physical-device checks",
+  "browsers": [
+    {
+      "name": "chromium",
+      "version": "158.0.8127.18"
+    },
+    {
+      "name": "firefox",
+      "version": "159.0"
+    },
+    {
+      "name": "webkit",
+      "version": "27.2"
+    }
+  ],
+  "checks": [
+    {
+      "browser": "chromium",
+      "name": "responsive page + WCAG automated scan at 320px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "name": "responsive page + WCAG automated scan at 390px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "name": "responsive page + WCAG automated scan at 768px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "name": "responsive page + WCAG automated scan at 1440px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "name": "form errors, focus recovery and untrusted title rendered as text",
+      "result": "passed"
+    },
+    {
+      "browser": "chromium",
+      "name": "full session flow, pause stability, extension, return navigation, checkpoint, skip and history",
+      "result": "passed"
+    },
+    {
+      "browser": "chromium",
+      "name": "explicit self-report saved independently from session completion",
+      "result": "passed"
+    },
+    {
+      "browser": "chromium",
+      "name": "missing usage permits manual focus; reset Escape preserves records; confirmed reset clears records",
+      "result": "passed"
+    },
+    {
+      "browser": "chromium",
+      "name": "native walkthrough plays and captions load",
+      "result": "passed",
+      "duration": 86.021333,
+      "width": 1280,
+      "height": 720,
+      "tracks": 1,
+      "cues": 22
+    },
+    {
+      "browser": "chromium",
+      "name": "no runtime errors, broken resources, external requests or browser storage",
+      "result": "passed"
+    },
+    {
+      "browser": "chromium",
+      "name": "standalone demo works at 320px with reduced motion",
+      "result": "passed",
+      "incompleteRules": []
+    },
+    {
+      "browser": "chromium",
+      "name": "without JavaScript: project, captions/video markup and written walkthrough remain available",
+      "result": "passed"
+    },
+    {
+      "browser": "firefox",
+      "name": "responsive page + WCAG automated scan at 320px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "name": "responsive page + WCAG automated scan at 390px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "name": "responsive page + WCAG automated scan at 768px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "name": "responsive page + WCAG automated scan at 1440px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "name": "form errors, focus recovery and untrusted title rendered as text",
+      "result": "passed"
+    },
+    {
+      "browser": "firefox",
+      "name": "full session flow, pause stability, extension, return navigation, checkpoint, skip and history",
+      "result": "passed"
+    },
+    {
+      "browser": "firefox",
+      "name": "explicit self-report saved independently from session completion",
+      "result": "passed"
+    },
+    {
+      "browser": "firefox",
+      "name": "missing usage permits manual focus; reset Escape preserves records; confirmed reset clears records",
+      "result": "passed"
+    },
+    {
+      "browser": "firefox",
+      "name": "native walkthrough plays and captions load",
+      "result": "passed",
+      "duration": 86.021333,
+      "width": 1280,
+      "height": 720,
+      "tracks": 1,
+      "cues": 22
+    },
+    {
+      "browser": "firefox",
+      "name": "no runtime errors, broken resources, external requests or browser storage",
+      "result": "passed"
+    },
+    {
+      "browser": "firefox",
+      "name": "standalone demo works at 320px with reduced motion",
+      "result": "passed",
+      "incompleteRules": []
+    },
+    {
+      "browser": "firefox",
+      "name": "without JavaScript: project, captions/video markup and written walkthrough remain available",
+      "result": "passed"
+    },
+    {
+      "browser": "webkit",
+      "name": "responsive page + WCAG automated scan at 320px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "name": "responsive page + WCAG automated scan at 390px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "name": "responsive page + WCAG automated scan at 768px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "name": "responsive page + WCAG automated scan at 1440px",
+      "result": "passed",
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "name": "form errors, focus recovery and untrusted title rendered as text",
+      "result": "passed"
+    },
+    {
+      "browser": "webkit",
+      "name": "full session flow, pause stability, extension, return navigation, checkpoint, skip and history",
+      "result": "passed"
+    },
+    {
+      "browser": "webkit",
+      "name": "explicit self-report saved independently from session completion",
+      "result": "passed"
+    },
+    {
+      "browser": "webkit",
+      "name": "missing usage permits manual focus; reset Escape preserves records; confirmed reset clears records",
+      "result": "passed"
+    },
+    {
+      "browser": "webkit",
+      "name": "native walkthrough plays and captions load",
+      "result": "passed",
+      "duration": 86.0213333,
+      "width": 1196,
+      "height": 673,
+      "tracks": 1,
+      "cues": 22
+    },
+    {
+      "browser": "webkit",
+      "name": "no runtime errors, broken resources, external requests or browser storage",
+      "result": "passed"
+    },
+    {
+      "browser": "webkit",
+      "name": "standalone demo works at 320px with reduced motion",
+      "result": "passed",
+      "incompleteRules": []
+    },
+    {
+      "browser": "webkit",
+      "name": "without JavaScript: project, captions/video markup and written walkthrough remain available",
+      "result": "passed"
+    }
+  ],
+  "result": "passed"
+}

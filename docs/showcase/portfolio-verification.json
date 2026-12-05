@@ -1,0 +1,62 @@
+{
+  "scope": "Focused local FocusLoop portfolio suite only",
+  "reports": [
+    {
+      "executedAt": "2026-12-05T15:55:48.580Z",
+      "engine": "chromium",
+      "results": {
+        "focusloop": {
+          "caseViewports": [
+            320,
+            390,
+            768,
+            1440
+          ],
+          "video": "plays with English captions",
+          "demo": "complete same-origin browser journey",
+          "policy": "existing Vercel CSP unchanged",
+          "errors": 0,
+          "failedResources": 0
+        }
+      }
+    },
+    {
+      "executedAt": "2026-12-05T15:56:04.146Z",
+      "engine": "firefox",
+      "results": {
+        "focusloop": {
+          "caseViewports": [
+            320,
+            390,
+            768,
+            1440
+          ],
+          "video": "plays with English captions",
+          "demo": "complete same-origin browser journey",
+          "policy": "existing Vercel CSP unchanged",
+          "errors": 0,
+          "failedResources": 0
+        }
+      }
+    },
+    {
+      "executedAt": "2026-12-05T15:56:30.350Z",
+      "engine": "webkit",
+      "results": {
+        "focusloop": {
+          "caseViewports": [
+            320,
+            390,
+            768,
+            1440
+          ],
+          "video": "plays with English captions",
+          "demo": "complete same-origin browser journey",
+          "policy": "existing Vercel CSP unchanged",
+          "errors": 0,
+          "failedResources": 0
+        }
+      }
+    }
+  ]
+}

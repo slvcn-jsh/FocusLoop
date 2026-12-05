@@ -2,6 +2,12 @@
 
 Research-informed, native Android digital wellbeing application. The supplied research and visual references are preserved in Git. `android/` contains the **0.3 native interface**, built on the verified Room core. See the [UI implementation blueprint](docs/design/UI_IMPLEMENTATION_BLUEPRINT.md), [current UI/device results](docs/engineering/NATIVE_UI_RESULTS.md), [audit](docs/engineering/PHASE_0_AUDIT.md), [historical feasibility findings](docs/engineering/PHASE_1_RESULTS.md), and [historical core results](docs/engineering/PHASE_2_RESULTS.md).
 
+## Portfolio preview
+
+`showcase/` is a separate, dependency-free static web presentation with an interactive session simulation and a captioned native-screen walkthrough. It does not run the APK or collect device usage. From `showcase/`, run `npm run dev` and open the printed loopback URL; Node.js 22.12+ is required for development only. See [showcase setup and integration](showcase/README.md), [feasibility](docs/showcase/FEASIBILITY.md), and [walkthrough provenance](docs/showcase/WALKTHROUGH.md). The Android app remains Kotlin/Compose and local-first.
+
+Published through the existing portfolio: [FocusLoop case study](https://joshuasalvacion.dev/projects/focusloop#product) and [browser simulation](https://joshuasalvacion.dev/demos/focusloop/demo). See the [December 6 publication record](docs/showcase/DEPLOYMENT_2026-12-06.md) for the release revision, verification and limits. This publishes the showcase, not a native Android production release.
+
 ## Read first
 1. `AGENTS.md` — permanent Codex rules.
 2. `agent/CODEX_MASTER_PROMPT.md` — kickoff instructions and staged execution.

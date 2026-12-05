@@ -1,0 +1,33 @@
+{
+  "sourceCommit": "ac54d8db9361e83a176144e19ca886f61a88334e",
+  "captures": [
+    {
+      "source": "docs/qa/evidence/native-ui/compact-home.png",
+      "output": "assets/native-home.webp",
+      "width": 695,
+      "height": 1600,
+      "sourceSha256": "4e6aaeb413d3c2ba68cd26e5520101d94e4a2b4cb8e055c963038c877e7e7999",
+      "outputSha256": "55a93747cd69cb9627d439bb38e0452d4316c9e02bedfadc1d2aa81c401fc4a1",
+      "sourceKind": "Native Compose synthetic test capture; original banner preserved"
+    },
+    {
+      "source": "docs/qa/evidence/native-ui/compact-active.png",
+      "output": "assets/native-active.webp",
+      "width": 695,
+      "height": 1600,
+      "sourceSha256": "46b4c6cf53f23c15e5bea630142f15e5e7134579a8add1626e4201b728377bcd",
+      "outputSha256": "3efb955a5861431c7c4085b986cdc84aadf65b14e9063d0c2ee5c0150f524a88",
+      "sourceKind": "Native Compose synthetic test capture; original banner preserved"
+    },
+    {
+      "source": "docs/qa/evidence/native-ui/unfolded-home.png",
+      "output": "assets/native-expanded.webp",
+      "width": 1000,
+      "height": 1219,
+      "sourceSha256": "4f95a9c9e664c9467f42ad1ff1cfbfc545082e4905521d75e054a6c052ed9047",
+      "outputSha256": "b89eb3417372ef20ab6eb61d15450787609df44b243f5ad5bfe47acf46216c16",
+      "sourceKind": "Native Compose synthetic test capture; original banner preserved"
+    }
+  ],
+  "loopSvg": "Original geometric SVG authored for this showcase; no external asset pack."
+}

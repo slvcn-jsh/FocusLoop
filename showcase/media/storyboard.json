@@ -1,0 +1,130 @@
+{
+  "title": "FocusLoop — a little awareness, a plan that stays yours",
+  "updated": "2026-12-05",
+  "nativeVersion": "0.3-native-ui",
+  "sourceCommit": "ac54d8db9361e83a176144e19ca886f61a88334e",
+  "captureReport": "docs/engineering/NATIVE_UI_RESULTS.md",
+  "provenance": "Native screen walkthrough · synthetic test captures",
+  "disclosure": "Representative native test screens, not a continuous recording. Sample states differ between captures. No private device usage is shown.",
+  "voice": "Microsoft Zira Desktop",
+  "segments": [
+    {
+      "id": "introduction",
+      "eyebrow": "A WORK IN PROGRESS",
+      "title": "A little awareness.\nA plan that stays yours.",
+      "description": "Meet FocusLoop, a native Android project exploring intentional app use, voluntary sessions, and reflection.",
+      "screenshot": "compact-home.png",
+      "caption": "Native Android · Kotlin + Jetpack Compose",
+      "narration": "Meet FocusLoop, a native Android project for intentional app use. This walkthrough presents representative native screens with synthetic test data. Development is still in progress.",
+      "duration": 10,
+      "requirements": [
+        "FR-10",
+        "FR-14"
+      ]
+    },
+    {
+      "id": "awareness",
+      "eyebrow": "01 / NOTICE",
+      "title": "Context before\njudgement.",
+      "description": "Usage observations offer context. They do not tell FocusLoop why an app was opened, or whether a task was completed.",
+      "screenshot": "compact-home.png",
+      "caption": "Example usage only · permission optional on Android",
+      "narration": "The home screen brings intentions and usage context together. These numbers are examples. Android Usage Access is optional, and manual sessions remain available without it.",
+      "duration": 10,
+      "requirements": [
+        "FR-03",
+        "FR-04",
+        "FR-10"
+      ]
+    },
+    {
+      "id": "intention",
+      "eyebrow": "02 / CHOOSE",
+      "title": "Name your\nnext intention.",
+      "description": "Choose a title and planned duration. A target app and reminders are optional. Save a template when it is useful.",
+      "screenshot": "compact-editor.png",
+      "caption": "Editor viewport · content above is outside this capture",
+      "narration": "Create an intention with a title and planned duration. An app target and reminders are optional. This editor capture shows the lower part of the form.",
+      "duration": 10,
+      "requirements": [
+        "FR-06",
+        "FR-11"
+      ]
+    },
+    {
+      "id": "session",
+      "eyebrow": "03 / STAY IN CONTROL",
+      "title": "Pause. Extend.\nFinish when ready.",
+      "description": "Run one session at a time. Keep the original plan, record extensions, and make a new choice without a forced lockout.",
+      "screenshot": "compact-active.png",
+      "caption": "App-owned session time · separate from device usage",
+      "narration": "Start one session at a time. Pause, resume, extend, or finish when ready. Session time is app owned, and extensions preserve the original plan.",
+      "duration": 10,
+      "requirements": [
+        "FR-07",
+        "FR-08",
+        "FR-10",
+        "FR-14"
+      ]
+    },
+    {
+      "id": "reflection",
+      "eyebrow": "04 / REFLECT, IF YOU WANT",
+      "title": "Your perspective\nis optional.",
+      "description": "Report how the session went, or choose not to answer. Finishing a session and reporting an outcome are separate actions.",
+      "screenshot": "compact-reflection.png",
+      "caption": "Self-reported outcome · skipping is not failure",
+      "narration": "After finishing, choose whether to reflect. Completed, partly completed, and not completed are self reported outcomes. Choosing not to answer is always a valid option.",
+      "duration": 10,
+      "requirements": [
+        "FR-09",
+        "FR-10",
+        "FR-14"
+      ]
+    },
+    {
+      "id": "summary",
+      "eyebrow": "05 / LOOK BACK",
+      "title": "Keep the plan\nin perspective.",
+      "description": "Review the original intention, extensions, and recorded session time. The app does not infer achievement from time spent.",
+      "screenshot": "compact-summary.png",
+      "caption": "Independent sample screen · not the previous capture's session",
+      "narration": "Review the original plan, extensions, and recorded session time. These independent test screens use different sample states, and are not a continuous recording of one session.",
+      "duration": 10,
+      "requirements": [
+        "FR-08",
+        "FR-09",
+        "FR-10"
+      ]
+    },
+    {
+      "id": "adaptive",
+      "eyebrow": "06 / ROOM TO ADAPT",
+      "title": "One app.\nMore room to focus.",
+      "description": "Compact and expanded layouts follow the available window width. This captured expanded layout is a test viewport, not a live folding demonstration.",
+      "screenshot": "unfolded-home.png",
+      "caption": "680 dp synthetic viewport · real fold transitions need manual review",
+      "narration": "FocusLoop includes compact and expanded layouts. This expanded test viewport shows how panels adapt. Live folding, resizing, and assistive technology still need further manual review.",
+      "duration": 10,
+      "requirements": [
+        "FR-12"
+      ]
+    },
+    {
+      "id": "closing",
+      "eyebrow": "EXPLORE THE CURRENT MILESTONE",
+      "title": "Small choices.\nAn evolving project.",
+      "description": "Explore the browser demo for a hands-on introduction. It uses sample data and represents selected Android flows, while development continues.",
+      "screenshot": "compact-settings.png",
+      "caption": "In development · no effectiveness or release-readiness claim",
+      "narration": "Explore the interactive browser demo to try the core journey with sample data. The native Android app remains the reference as FocusLoop develops toward its next milestone.",
+      "duration": 10,
+      "requirements": [
+        "FR-02",
+        "FR-10",
+        "FR-13",
+        "FR-14"
+      ]
+    }
+  ]
+}

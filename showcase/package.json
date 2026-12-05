@@ -12,6 +12,9 @@
     "test:browser": "node scripts/browser-check.mjs",
     "check": "npm test && node scripts/check-assets.mjs",
     "milestone:sync": "node scripts/sync-milestone.mjs",
+    "milestone:status": "node scripts/milestone-status.mjs",
+    "portfolio:check": "node scripts/sync-portfolio.mjs --check",
+    "portfolio:sync": "node scripts/sync-portfolio.mjs",
     "export": "node scripts/export.mjs"
   },
   "devDependencies": {

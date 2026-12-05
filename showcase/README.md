@@ -39,37 +39,23 @@ npm run test:browser
 
 Automated axe scans are useful evidence, not accessibility certification or a substitute for human screen-reader review. These web checks do not refresh historical Android device-test results.
 
-## Add to an existing portfolio
+## Maintain the existing portfolio
 
-1. Review the local preview and keep the demonstration disclosures visible.
-2. Export to a **new** destination directory:
+Start with [SHOWCASE.md](../SHOWCASE.md). The showcase was published on December 6, 2026 through the existing portfolio at https://joshuasalvacion.dev/projects/focusloop#product. The authoring source stays here; a managed, reviewed copy lives in the portfolio. Ordinary Android development can continue without changing that published snapshot.
 
-   ```powershell
-   npm run export -- --out ../tmp/focusloop-public
-   ```
+From the repository root:
 
-   The parent must exist. The command refuses an existing target and never deletes files. It copies only 17 allowlisted runtime assets; no Android source, node_modules, tests, authoring scripts or private captures are exported.
+```powershell
+npm --prefix showcase run milestone:status
+npm --prefix showcase run portfolio:check -- --portfolio "C:/path/to/joshua-portfolio"
+npm --prefix showcase run portfolio:sync -- --portfolio "C:/path/to/joshua-portfolio"
+```
 
-3. Copy that bundle into the portfolio's static/public directory, for example `public/demos/focusloop/`. Preserve its relative paths. Link to `/demos/focusloop/index.html` for the full project preview. A dedicated link is usually easier to navigate than a nested scrolling demo.
-4. To embed only the interaction, use an iframe with a descriptive title and a direct-link alternative:
+Comparison is read-only. Sync validates source metadata and managed asset hashes, reuses the portfolio's own mounting adapter, and requires a clean/current checkout before writing. Identical bundles are a no-op. It never commits, pushes, publishes, installs dependencies or updates the saved production record. The guide separates preparing a local update from an authorized release and actual live verification.
 
-   ```html
-   <iframe
-     src="/demos/focusloop/demo.html"
-     title="FocusLoop interactive browser simulation — sample data"
-     width="620"
-     height="1100"
-     loading="lazy"
-   ></iframe>
-   <a href="/demos/focusloop/demo.html">Open the FocusLoop demo separately</a>
-   ```
+Use the managed importer for the existing Vercel site: it mounts URLs for extensionless routes and preserves provenance. Do not hand-edit the portfolio's public copy, blindly overwrite another worktree, weaken security headers or paste credentials into this project. The original source reference remains the native app, not the web simulation.
 
-   Put responsive sizing/borders in the portfolio's existing external stylesheet. For a same-origin iframe, check the host's existing `frame-src`/`frame-ancestors` policy and test keyboard entry/exit. Do not weaken a global CSP or add broad framing exceptions. Preserve the standalone link on small screens.
-
-5. The video/caption/poster can alternatively be rendered using the portfolio's existing video component, with the accurate label **“Native screen walkthrough · synthetic test captures”**, written alternative and synthetic-narration disclosure. It is not a live recording.
-6. Run the portfolio's own type/lint/build/link and browser checks after integration. Review its asset allowlist and prerender validators: `.mjs`, `.vtt`, `.mp4` and local demo pages may need deliberate support. Do not suppress failures or mislabel Android as a browser-hosted native app.
-
-The existing `joshua-portfolio/char` checkout now integrates this bundle into its FocusLoop case study, with an inline captioned video and links to the same-origin browser demo and full showcase. Its security policy remains unchanged. A managed importer and hash manifest support future refreshes without silently overwriting independent edits. These are local changes; no commit, push or deployment was performed. No paid emulator service is necessary for this approach.
+`npm run export -- --out <new directory>` remains available for another static host. It refuses an existing destination and copies only the reviewed runtime allowlist. A raw export does not apply the existing portfolio's URL adapter; do not use manual copying as a shortcut for that integration.
 
 ## Refresh a milestone
 

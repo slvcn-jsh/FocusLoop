@@ -4,6 +4,8 @@ Research-informed, native Android digital wellbeing application. The supplied re
 
 ## Portfolio preview
 
+For the next major milestone, start with [SHOWCASE.md](SHOWCASE.md). Ordinary Android development can continue while the public preview stays at its last verified milestone. `npm --prefix showcase run milestone:status` reports the saved checkpoint and native changes; the guide includes guarded local comparison/sync commands and a future-session handoff.
+
 `showcase/` is a separate, dependency-free static web presentation with an interactive session simulation and a captioned native-screen walkthrough. It does not run the APK or collect device usage. From `showcase/`, run `npm run dev` and open the printed loopback URL; Node.js 22.12+ is required for development only. See [showcase setup and integration](showcase/README.md), [feasibility](docs/showcase/FEASIBILITY.md), and [walkthrough provenance](docs/showcase/WALKTHROUGH.md). The Android app remains Kotlin/Compose and local-first.
 
 Published through the existing portfolio: [FocusLoop case study](https://joshuasalvacion.dev/projects/focusloop#product) and [browser simulation](https://joshuasalvacion.dev/demos/focusloop/demo). See the [December 6 publication record](docs/showcase/DEPLOYMENT_2026-12-06.md) for the release revision, verification and limits. This publishes the showcase, not a native Android production release.

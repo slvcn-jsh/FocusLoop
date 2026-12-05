@@ -14,3 +14,12 @@
 - For every change: identify affected requirement IDs, tests, limitations, and files changed.
 - Do not overwrite references; commit incrementally. Do not upload private device usage data.
 - If a reference is inaccessible, state that and rely on supplied local exports; do not claim complete site traversal.
+
+## Portfolio milestone maintenance
+
+- Read `SHOWCASE.md` when refreshing the portfolio or closing a substantial native milestone.
+- `showcase/` owns the demo/video authoring source; the portfolio owns its reviewed imported bundle. Never hand-edit that imported copy.
+- Keep the public showcase at its last verified milestone while Android development continues. Routine fixes do not require a demo/video rebuild.
+- At major milestones, assess whether demonstrated behavior/visuals changed, and report whether a showcase refresh is warranted. Do not automatically relabel old captures or regenerate metrics.
+- Use the documented status/check/sync commands and the current portfolio source. Preserve dirty or concurrent portfolio work; local sync is not publication authorization.
+- Update the saved production-verification record only after an authorized release passes actual live checks. Never invent native-device evidence or silently publish an unfinished milestone.

@@ -1,5 +1,7 @@
 # Milestone maintenance
 
+Start with [SHOWCASE.md](../../SHOWCASE.md) for the quick return path, ownership map, status and guarded portfolio-sync commands. This document is the detailed asset checklist.
+
 Publish one stable milestone while Android development continues. Update affected assets when the demonstrated experience changes, rather than recording every internal change.
 
 | Change | Action |
@@ -20,7 +22,7 @@ Publish one stable milestone while Android development continues. Update affecte
 6. Review originals, update the explicit capture allowlist if needed, and run `python scripts/prepare-assets.py`. Update HTML dimensions/alt text for changed images. Hashes are recorded in `assets/provenance.json`.
 7. Update affected script/storyboard sections; rebuild the MP4/VTT/poster using `scripts/build-walkthrough.py`. Review decoded frames, caption timing, narration, any fixture discontinuity and accurate capture descriptions.
 8. Run `npm ci`, `npm run check`, and `npm run test:browser`. Review actual screenshots and outstanding manual checks. Do not count missing binaries, unsupported codecs or unrun checks as passes.
-9. Export to a new directory with `npm run export -- --out <new-directory>`. Review bundle content, integrate into the confirmed portfolio and run its own checks. Review staging before separately authorized publication.
+9. For the existing portfolio, run the read-only comparison and guarded local sync from `SHOWCASE.md` against the current, clean portfolio checkout. Its managed adapter mounts URLs and records source/output hashes. Manual export is available for other static hosts but is not a replacement for this adapter on Vercel. Run portfolio checks and review staging before separately authorized publication.
 10. Record results and limitations. Keep the live showcase tied to the previous stable milestone until the replacement is ready; a failed refresh must not overwrite the usable published version.
 
 ## Requirements

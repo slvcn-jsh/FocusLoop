@@ -3,6 +3,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
+import { nativeVersionAt } from "./milestone-status.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 let checked = 0;
@@ -39,6 +40,11 @@ const milestone = JSON.parse(
 );
 assert.match(milestone.sourceCommit, /^[a-f0-9]{40}$/);
 assert.match(milestone.updated, /^\d{4}-\d{2}-\d{2}$/);
+assert.equal(
+  nativeVersionAt(resolve(root, ".."), milestone.sourceCommit),
+  milestone.nativeVersion,
+  "Showcase version must match the native version at the selected Git commit.",
+);
 const storyboard = JSON.parse(
   await readFile(resolve(root, "media/storyboard.json"), "utf8"),
 );

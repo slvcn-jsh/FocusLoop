@@ -4,7 +4,7 @@ import { stat } from "node:fs/promises";
 import { dirname, extname, resolve, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const defaultRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const types = {
   ".html": "text/html; charset=utf-8",
   ".css": "text/css; charset=utf-8",
@@ -19,7 +19,7 @@ const types = {
   ".md": "text/plain; charset=utf-8",
 };
 
-export function createShowcaseServer() {
+export function createShowcaseServer({ root = defaultRoot } = {}) {
   return createServer(async (request, response) => {
     response.setHeader("X-Content-Type-Options", "nosniff");
     response.setHeader("Referrer-Policy", "no-referrer");

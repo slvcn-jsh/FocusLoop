@@ -15,7 +15,10 @@
     "milestone:status": "node scripts/milestone-status.mjs",
     "portfolio:check": "node scripts/sync-portfolio.mjs --check",
     "portfolio:sync": "node scripts/sync-portfolio.mjs",
-    "export": "node scripts/export.mjs"
+    "export": "node scripts/export.mjs",
+    "package:validate": "node scripts/canonical-cli.mjs --validate",
+    "package:browser": "node scripts/canonical-browser-check.mjs",
+    "transcript:prepare": "node scripts/prepare-transcript.mjs"
   },
   "devDependencies": {
     "axe-core": "4.14.0",

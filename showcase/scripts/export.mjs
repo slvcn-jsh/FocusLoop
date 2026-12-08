@@ -3,6 +3,10 @@ import { mkdir, copyFile, readFile } from "node:fs/promises";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
+if (process.argv.includes("--canonical")) {
+  const { main } = await import("./canonical-cli.mjs");
+  await main(process.argv.slice(2));
+} else {
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const flag = process.argv.indexOf("--out");
 if (flag < 0 || !process.argv[flag + 1])
@@ -42,3 +46,4 @@ const milestone = JSON.parse(
 console.log(
   `Exported ${files.length} runtime files for ${milestone.nativeVersion} to ${destination}. No deployment performed.`,
 );
+}

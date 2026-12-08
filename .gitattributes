@@ -1,0 +1,39 @@
+# Scoped cross-platform byte policies for the exact 33-file FocusLoop canonical producer capsule.
+# Nonhistorical authoring, script, control, and HTML/JS/CSS text: normalize/checkout as LF.
+.gitattributes text eol=lf
+showcase/app.mjs text eol=lf
+showcase/assets/loop.svg text eol=lf
+showcase/demo.html text eol=lf
+showcase/index.html text eol=lf
+showcase/media/storyboard.json text eol=lf
+showcase/media/transcript.html text eol=lf
+showcase/milestone.json text eol=lf
+showcase/package.json text eol=lf
+showcase/scripts/canonical-browser-check.mjs text eol=lf
+showcase/scripts/canonical-cli.mjs text eol=lf
+showcase/scripts/canonical-package.mjs text eol=lf
+showcase/scripts/export.mjs text eol=lf
+showcase/scripts/phase6-approved-inputs.json text eol=lf
+showcase/scripts/prepare-phase6-inputs.mjs text eol=lf
+showcase/scripts/prepare-transcript.mjs text eol=lf
+showcase/scripts/serve.mjs text eol=lf
+showcase/session.mjs text eol=lf
+showcase/site.mjs text eol=lf
+showcase/styles.css text eol=lf
+showcase/tests/canonical-package.test.mjs text eol=lf
+
+# Historical native evidence and approved CRLF authoring originals with provenance pins: preserve exact raw bytes.
+docs/qa/evidence/native-ui-verification.json -text
+showcase/assets/provenance.json -text
+showcase/media/build-info.json -text
+showcase/media/transcript.md -text
+showcase/media/walkthrough.vtt -text
+
+# Binary media and approved card WebP encodings.
+showcase/assets/native-active.webp binary
+showcase/assets/native-expanded.webp binary
+showcase/assets/native-home.webp binary
+showcase/captures/focusloop-home.webp binary
+showcase/captures/focusloop-session.webp binary
+showcase/media/walkthrough-poster.jpg binary
+showcase/media/walkthrough.mp4 binary

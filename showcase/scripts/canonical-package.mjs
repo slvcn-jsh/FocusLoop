@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { renderTranscript } from './prepare-transcript.mjs';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+export const REPOSITORY_URL = 'https://github.com/slvcn-jsh/FocusLoop';
 export const BASELINE = 'b0990281300f868dc826fc8d8808ad52f652c64f';
 export const MEDIA_REVISION = 'ac54d8db9361e83a176144e19ca886f61a88334e';
 export const TESTED_REVISION = '6ce57556b8137b8bae87ece67d28b6c40c2b649f';
@@ -25,7 +26,8 @@ export const INPUTS = [...new Set([
 export const README = `# FocusLoop canonical producer package — transport v1
 
 21 payloads plus manifest.json and this maintainer-only guide. Do not publish the
-two control files, authoring scripts, tests or private Android source.
+two control files, authoring scripts or tests; public source lives at
+https://github.com/slvcn-jsh/FocusLoop.
 
 Validate from the FocusLoop producer: npm --prefix showcase run package:validate -- --package <directory> --check-producer-inputs
 Assemble: npm --prefix showcase run export -- --canonical --out <directory>
@@ -46,8 +48,9 @@ and local synthetic speech, not continuous interaction. Browser simulation is
 separate and memory-only. Native Room, usage permissions, alarms, physical fold
 behavior and TalkBack are not proven by this preview or package acceptance.
 
-Source is private. Historical native evidence is sanitized; no new device or
-production verification is asserted. Card WebPs retain accepted portfolio bytes.
+Source is public at https://github.com/slvcn-jsh/FocusLoop. Historical native evidence
+is sanitized; no new device or production verification is asserted. Card WebPs retain
+accepted portfolio bytes.
 P5-L01 remains DEFERRED / DOCUMENTED LIMITATION.
 P7-LINUX and P7-LINK remain OPEN / UNVERIFIED / RELEASE-BLOCKING.
 This is producer delivery, not consumer intake or release certification.
@@ -89,7 +92,7 @@ export function parseCanonical(bytes, name) {
   return result;
 }
 function hygiene(text, name) {
-  assert(!/github\.com[/:]slvcn-jsh\/FocusLoop|(?:^|[\s"'=(])(?:[A-Za-z]:[\\/]|\/(?:Users|home)\/)|(?:gh[pousr]_|github_pat_)[A-Za-z0-9_]{15,}|AKIA[0-9A-Z]{16}|-----BEGIN [^-]*PRIVATE KEY|(?:postgres(?:ql)?|mongodb(?:\+srv)?):\/\//i.test(text), `${name}: private link/path or credential-like content`);
+  assert(!/github\.com[/:]slvcn-jsh\/(?:freshkeep|ResolveOps|procura)|(?:^|[\s"'=(])(?:[A-Za-z]:[\\/]|\/(?:Users|home)\/)|(?:gh[pousr]_|github_pat_)[A-Za-z0-9_]{15,}|AKIA[0-9A-Z]{16}|-----BEGIN [^-]*PRIVATE KEY|(?:postgres(?:ql)?|mongodb(?:\+srv)?):\/\//i.test(text), `${name}: private link/path or credential-like content`);
 }
 export async function inventory(root) {
   await safePath(root);
@@ -167,7 +170,7 @@ function chapters(inputs) {
 function manifestFor(inputs, payloads, source, migrations) {
   const anchors = JSON.parse(inputs.get('showcase/scripts/phase6-approved-inputs.json'));
   return {
-    schemaVersion: 1, projectSlug: 'focusloop', sourcePublic: false, packageSource: source,
+    schemaVersion: 1, projectSlug: 'focusloop', sourcePublic: true, repositoryUrl: REPOSITORY_URL, packageSource: source,
     android: { version: '0.3-native-ui', sourceCommit: MEDIA_REVISION }, preview: { showcaseVersion: '0.1.0', updated: '2026-12-05' },
     revisions: { testedRevision: TESTED_REVISION, testedDate: '2026-11-17', mediaRevision: MEDIA_REVISION, mediaDate: '2026-12-05', observedDeployedRevision: null, observedDeployedAt: null, artifactFirstCommittedAtRevision: '9c0ac17d58225aa775cbbf96bc5269ebbd2b185c', attributionNote: 'mediaRevision names the approved native reference, not the later AVP assembly or current producer baseline. Native implementation/test record, media, packaging and current verification are distinct. No current deployment claim.' },
     developmentBaseline: { observedOn: anchors.recordedAt, remoteBranch: 'master', remoteRevision: anchors.remoteDevelopmentRevision, localDevelopmentRevision: anchors.localDevelopmentRevision, localDevelopmentVersion: anchors.localDevelopmentVersion, included: false, note: 'Read-only baseline observation. Local 0.7 changes were not synchronized or incorporated.' },
@@ -247,7 +250,8 @@ export async function verifyPackage(directory, { repo = ROOT, checkProducer = fa
   const manifest = parseCanonical(raw, 'manifest.json');
   assert.equal(manifest.schemaVersion, 1, 'Unsupported schemaVersion');
   assert.equal(manifest.projectSlug, 'focusloop', 'Wrong application profile');
-  assert.equal(manifest.sourcePublic, false, 'Private source boundary required');
+  assert.equal(manifest.sourcePublic, true, 'Public source visibility required');
+  assert.equal(manifest.repositoryUrl, REPOSITORY_URL, 'Unexpected public repositoryUrl');
   const expectedNames = [...SPECS.map(s => s.sourcePath), 'manifest.json', 'README.md'].sort();
   same(await inventory(directory), expectedNames, 'Package inventory must be exactly 21 payloads + 2 controls');
   assert.equal(manifest.files?.length, 21, 'Expected exactly 21 fixed file roles');

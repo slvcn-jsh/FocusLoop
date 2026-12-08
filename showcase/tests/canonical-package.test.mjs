@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import * as fs from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { ROOT, INPUTS, LEGACY_FILES, GATES, assemble, packageCanonical, verifyPackage, readRegular, inventory, jsonBytes, identity, sha } from '../scripts/canonical-package.mjs';
+import { ROOT, REPOSITORY_URL, INPUTS, LEGACY_FILES, GATES, assemble, packageCanonical, verifyPackage, readRegular, inventory, jsonBytes, identity, sha } from '../scripts/canonical-package.mjs';
 
 // Every write is confined to this disposable producer-owned fixture tree.
 test('canonical FocusLoop delivery regressions', async t => {
@@ -45,7 +45,7 @@ test('canonical FocusLoop delivery regressions', async t => {
     }
   }
 
-  await t.test('valid exact inventory, private boundary, historical/current attribution', async () => {
+  await t.test('valid exact inventory, public repository metadata, historical/current attribution', async () => {
     const dir = await fixture();
     const result = await verifyPackage(dir, { probe: false, checkProducer: true });
     assert.equal(result.packageFiles, 23);
@@ -54,6 +54,8 @@ test('canonical FocusLoop delivery regressions', async t => {
     assert.equal(result.narrationChapters, 8);
     assert.deepEqual(result.gates, GATES);
     const m = source.manifest;
+    assert.equal(m.sourcePublic, true);
+    assert.equal(m.repositoryUrl, REPOSITORY_URL);
     assert.notEqual(m.packageSource.baselineRevision, m.revisions.mediaRevision);
     assert.notEqual(m.revisions.testedRevision, m.revisions.mediaRevision);
     assert.equal(m.developmentBaseline.included, false);
@@ -67,7 +69,8 @@ test('canonical FocusLoop delivery regressions', async t => {
   for (const [label, change] of [
     ['schema', m => m.schemaVersion++],
     ['project', m => m.projectSlug = 'other'],
-    ['visibility', m => m.sourcePublic = true],
+    ['visibility', m => m.sourcePublic = false],
+    ['repositoryUrl', m => m.repositoryUrl = 'https://github.com/other/repo'],
     ['missing role', m => m.files.pop()],
     ['duplicate role', m => m.files[1] = m.files[0]],
     ['traversal', m => m.files[0].sourcePath = '../sentinel'],
@@ -120,7 +123,7 @@ test('canonical FocusLoop delivery regressions', async t => {
     ['self-rehashed binary edit', 'media/walkthrough.mp4', Buffer.from('different film')],
     ['removed transcript narration', 'media/transcript.html', Buffer.from('<!doctype html><html lang="en"><title>Transcript</title><p>Incomplete</p></html>')],
     ['altered caption narration', 'media/walkthrough.vtt', Buffer.from(source.contents.get('media/walkthrough.vtt').toString().replace('FocusLoop', 'DifferentApp'))],
-    ['private source link', 'media/transcript.html', Buffer.from('<a href="https://github.com/slvcn-jsh/FocusLoop">Private source</a>')],
+    ['private sister repo link', 'media/transcript.html', Buffer.from('<a href="https://github.com/slvcn-jsh/freshkeep">Private source</a>')],
     ['manufactured native evidence', 'evidence/focusloop-verification.json', jsonBytes({ nativePassed: 200 })],
     ['BOM payload even with matching receipt', 'app.mjs', Buffer.concat([Buffer.from([239, 187, 191]), source.contents.get('app.mjs')])],
     ['invalid UTF-8 even with matching receipt', 'app.mjs', Buffer.from([255, 254, 255])],
